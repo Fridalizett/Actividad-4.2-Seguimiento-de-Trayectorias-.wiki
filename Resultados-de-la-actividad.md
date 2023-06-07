@@ -36,11 +36,23 @@ hyd = 4-3*cos(t)
 
     c) x =3cos(t)−cos(3t), y = 4sin(3t)
 ``` MATLAB
+%1 TIEMPO %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+tf=10;             % Tiempo de simulación en segundos (s)
+ts=0.03;            % Tiempo de muestreo en segundos (s)
+t=0:ts:tf;         % Vector de tiempo
+N= length(t);      % Muestras
+
 % TRAYECTORIA DESEADA
+hxd = 3*cos(t)-cos(3*t);
+hyd = 4*sin(3*t);
 
 % Matriz de Ganancias
- 
+  K=[6 0;...
+       0 6];
 ```
+![image](https://github.com/Fridalizett/Actividad-4.2-Seguimiento-de-Trayectorias-/assets/100945720/a77a3eea-7242-44c7-8fe1-29256a6c6da4)
+
+![image](https://github.com/Fridalizett/Actividad-4.2-Seguimiento-de-Trayectorias-/assets/100945720/e16e335b-00f8-412f-9d52-681b82c7bff3)
 
     d) x = cos(t) + 1/2cos(7t) + 1/3sen(17t), y = sen(t) + 1/2sen(7t) + 1/3cos(17t)
 ``` MATLAB
