@@ -144,4 +144,7 @@ hyd = 4*sin(t) -sin(4*t);
 
 ![image](https://github.com/Fridalizett/Actividad-4.2-Seguimiento-de-Trayectorias-/assets/100945720/0e2e1b79-0665-4d6c-b0df-2bdc44d48c7a)
 
+Para ésta trayectoria en particular se presentan muchas oscilaciones por el tipo de giros que se generan. Unas ganancias grandes hacen que se ajuste mejor el modelo, sin embargo debido a ello se requiere una frecuencia de muestreo mucho más baja.
 
+
+El comportamiento para cada una de las trayectorias es diferente ya que cada una requiere su ajuste en particular, ya que por ejemplo teniendo las mismas ganancias una trayectoria u otra puede generar mas oscilaciones, o cambiar la velocidad en la que hace el recorrido.
