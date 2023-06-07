@@ -1,0 +1,20 @@
+# Actividad 4.2 (Seguimiento de Trayectorias)
+
+## Implementar el código requerido para generar el seguimiento de las siguientes trayectorias con un robot tipo diferencial:
+ 
+
+    a) x =2cos(0.2*t), y = 2sen(0.4*t),**
+
+    b) x =t−3sen(t), y = 4−3cos(t)**
+
+    c) x =3cos(t)−cos(3t), y = 4sin(3t),**
+
+    d) x = cos(t) + 1/2cos(7t) + 1/3sen(17t), y = sen(t) + 1/2sen(7t) + 1/3cos(17t)**
+
+    e) x =17cos(t)+7cos(17+7t), y = 17sen(t) −7sen(17+7t), t ∈ [0,2π]**
+
+    f) x =2cos(t), y = 2sen(t)**
+
+    g) x =5t−4sen(t), y = 5t−4cos(t)**
+
+    h) x =4cos(t)+cos(4t), y = 4sen(t) −sen(4t)**
