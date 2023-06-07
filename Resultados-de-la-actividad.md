@@ -74,11 +74,21 @@ K=[6 0;...
 
     e) x =17cos(t)+7cos(17+7t), y = 17sen(t) −7sen(17+7t), t ∈ [0,2π]
 ``` MATLAB
+%1 TIEMPO %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+tf=10;             % Tiempo de simulación en segundos (s)
+ts=0.01;            % Tiempo de muestreo en segundos (s)
+t=0:ts:tf;         % Vector de tiempo
+N= length(t);      % Muestras
 % TRAYECTORIA DESEADA
-
+hxd = 17*cos(t)+7*cos(17+7*t);
+hyd = 17*sin(t)-7*sin(17+7*t);
 % Matriz de Ganancias
-
+K=[15 0;...
+   0 15];
 ```
+![image](https://github.com/Fridalizett/Actividad-4.2-Seguimiento-de-Trayectorias-/assets/100945720/71ec8fde-f1bd-47a6-b726-a9e5d40d1eb7)
+
+![image](https://github.com/Fridalizett/Actividad-4.2-Seguimiento-de-Trayectorias-/assets/100945720/fc62744d-79d9-4023-b79b-2cf6733c2f96)
 
     f) x =2cos(t), y = 2sen(t)
 ``` MATLAB
