@@ -5,6 +5,11 @@
 
     a) x =2cos(0.2*t), y = 2sen(0.4*t)
 
+![image](https://github.com/Fridalizett/Actividad-4.2-Seguimiento-de-Trayectorias-/assets/100945720/f01595a2-9abe-4ff5-a387-87fc7d0642b7)
+
+![image](https://github.com/Fridalizett/Actividad-4.2-Seguimiento-de-Trayectorias-/assets/100945720/924e95c4-3cbc-4319-9095-ed528e17af3c)
+
+
     b) x =t−3sen(t), y = 4−3cos(t)
 
     c) x =3cos(t)−cos(3t), y = 4sin(3t)
