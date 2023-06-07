@@ -92,11 +92,21 @@ K=[15 0;...
 
     f) x =2cos(t), y = 2sen(t)
 ``` MATLAB
+%1 TIEMPO %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+tf=10;             % Tiempo de simulación en segundos (s)
+ts=0.03;            % Tiempo de muestreo en segundos (s)
+t=0:ts:tf;         % Vector de tiempo
+N= length(t);      % Muestras
 % TRAYECTORIA DESEADA
-
+hxd = 2*cos(t);
+hyd = 2*sin(t);
 % Matriz de Ganancias
-
+ K=[5 0;...
+     0 8];
 ```
+![image](https://github.com/Fridalizett/Actividad-4.2-Seguimiento-de-Trayectorias-/assets/100945720/6d31592a-1285-4e49-97c5-a011961989fb)
+
+![image](https://github.com/Fridalizett/Actividad-4.2-Seguimiento-de-Trayectorias-/assets/100945720/51a10fb5-0881-4949-b6a2-a94b88e09e17)
 
     g) x =5t−4sen(t), y = 5t−4cos(t)
 ``` MATLAB
