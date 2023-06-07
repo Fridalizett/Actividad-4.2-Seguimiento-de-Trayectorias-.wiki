@@ -18,6 +18,8 @@ hyd = 2*sin(0.4*t);
 
 ![image](https://github.com/Fridalizett/Actividad-4.2-Seguimiento-de-Trayectorias-/assets/100945720/924e95c4-3cbc-4319-9095-ed528e17af3c)
 
+En esta trayectoria se observa como en cada vuelta se ajusta cada vez un poco más, probablemente con una frecuencia de muestreo más baja se ajustaría de mejor manera a la referencia.
+
 
     b) x =t−3sen(t), y = 4−3cos(t)
 ``` MATLAB
@@ -147,4 +149,4 @@ hyd = 4*sin(t) -sin(4*t);
 Para ésta trayectoria en particular se presentan muchas oscilaciones por el tipo de giros que se generan. Unas ganancias grandes hacen que se ajuste mejor el modelo, sin embargo debido a ello se requiere una frecuencia de muestreo mucho más baja.
 
 
-El comportamiento para cada una de las trayectorias es diferente ya que cada una requiere su ajuste en particular, ya que por ejemplo teniendo las mismas ganancias una trayectoria u otra puede generar mas oscilaciones, o cambiar la velocidad en la que hace el recorrido.
+El comportamiento para cada una de las trayectorias es diferente ya que cada una requiere su ajuste en particular, ya que por ejemplo teniendo las mismas ganancias una trayectoria u otra puede generar mas oscilaciones, o cambiar la velocidad en la que hace el recorrido. Cada trayectoria se puede ajustar tanto como uno desee, ya que se pueden ir haciendo diferentes pruebas variando los valores conforme a lo que necesitemos. En aplicaciones más específicas como en robots industriales por ejemplo, se puede trabajar un control mucho más exacto y preciso realizando las pruebas pertinentes.
