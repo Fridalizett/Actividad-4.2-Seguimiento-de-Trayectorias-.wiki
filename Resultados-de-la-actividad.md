@@ -21,29 +21,64 @@ hyd = 2*sin(0.4*t);
 
     b) x =t−3sen(t), y = 4−3cos(t)
 ``` MATLAB
+% TRAYECTORIA DESEADA
+hxd = t-3*sin(t)
+hyd = 4-3*cos(t)
+
+% Matriz de Ganancias
+    K=[5.2 0;...
+       0 5];
 ```
+![image](https://github.com/Fridalizett/Actividad-4.2-Seguimiento-de-Trayectorias-/assets/100945720/28f5cfcb-f033-45dd-9d7d-1c9b097e4012)
+
+![image](https://github.com/Fridalizett/Actividad-4.2-Seguimiento-de-Trayectorias-/assets/100945720/244dda53-3666-4803-9188-bfe376de60f1)
+
 
     c) x =3cos(t)−cos(3t), y = 4sin(3t)
 ``` MATLAB
+% TRAYECTORIA DESEADA
+
+% Matriz de Ganancias
+ 
 ```
 
     d) x = cos(t) + 1/2cos(7t) + 1/3sen(17t), y = sen(t) + 1/2sen(7t) + 1/3cos(17t)
 ``` MATLAB
+% TRAYECTORIA DESEADA
+
+% Matriz de Ganancias
+
 ```
 
     e) x =17cos(t)+7cos(17+7t), y = 17sen(t) −7sen(17+7t), t ∈ [0,2π]
 ``` MATLAB
+% TRAYECTORIA DESEADA
+
+% Matriz de Ganancias
+
 ```
 
     f) x =2cos(t), y = 2sen(t)
 ``` MATLAB
+% TRAYECTORIA DESEADA
+
+% Matriz de Ganancias
+
 ```
 
     g) x =5t−4sen(t), y = 5t−4cos(t)
 ``` MATLAB
+% TRAYECTORIA DESEADA
+
+% Matriz de Ganancias
+
 ```
 
     h) x =4cos(t)+cos(4t), y = 4sen(t) −sen(4t)
 ``` MATLAB
+% TRAYECTORIA DESEADA
+
+% Matriz de Ganancias
+
 ```
 
